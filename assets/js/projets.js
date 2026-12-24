@@ -81,7 +81,7 @@ const PROJETS = [
   {
     id: "anomalies-reseau-mobile",
     depot: "telecom-network-anomaly-detection",
-    enLigne: false,
+    enLigne: true,
     demo: "",
     domaine: "series",
     secteurs: ["telecom", "mines"],
@@ -139,7 +139,7 @@ const PROJETS = [
   {
     id: "fraude-sms",
     depot: "sms-fraud-detection",
-    enLigne: false,
+    enLigne: true,
     demo: "",
     domaine: "nlp",
     secteurs: ["telecom", "banque"],
